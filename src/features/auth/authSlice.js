@@ -4,8 +4,8 @@ const authSlice = createSlice({
 	name: "auth",
 	initialState: { data: null, loading: false, error: null },
 	reducers: {
-		login: (state) => {},
-		logout: (state) => {},
+		// login: (state) => {},
+		// logout: (state) => {},
 	},
 });
 
